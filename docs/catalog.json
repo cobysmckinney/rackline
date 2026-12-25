@@ -1,0 +1,25 @@
+{
+  "brand": "Rackline",
+  "notice": "Demo rates in USD · No purchase required",
+  "annualDiscount": 20,
+  "defaultWorkload": "web",
+  "defaultRegion": "virginia",
+  "workloads": [
+    { "id": "site", "name": "Website", "cpu": 1, "ram": 2, "ssd": 40 },
+    { "id": "web", "name": "Web app", "cpu": 2, "ram": 4, "ssd": 80 },
+    { "id": "store", "name": "Online store", "cpu": 4, "ram": 8, "ssd": 120 },
+    { "id": "database", "name": "Database", "cpu": 4, "ram": 16, "ssd": 240 }
+  ],
+  "regions": [
+    { "id": "virginia", "name": "Virginia, US", "extraCents": 0 },
+    { "id": "oregon", "name": "Oregon, US", "extraCents": 200 },
+    { "id": "frankfurt", "name": "Frankfurt, DE", "extraCents": 400 },
+    { "id": "singapore", "name": "Singapore, SG", "extraCents": 600 }
+  ],
+  "plans": [
+    { "id": "nano", "name": "Nano", "cpu": 1, "ram": 2, "ssd": 40, "monthlyCents": 800 },
+    { "id": "core", "name": "Core", "cpu": 2, "ram": 4, "ssd": 80, "monthlyCents": 1600 },
+    { "id": "plus", "name": "Plus", "cpu": 4, "ram": 8, "ssd": 160, "monthlyCents": 3200 },
+    { "id": "max", "name": "Max", "cpu": 8, "ram": 16, "ssd": 320, "monthlyCents": 6400 }
+  ]
+}
